@@ -1,0 +1,73 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/cloud/users/admin?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:08 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:09 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=82qZ7CQEnCMTss14JGrAym4g1uWVnaL7q8%2F4c9wQk0AqsOsh65idaTP2ZbhfG9mFqni27ssVt4rpIq80lBukg%2FwQWMyBlfbC8yLQ2GtwJX1E1uqZ%2BRKkIFGvhoob8rqK;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=2166a367d058811e596bf84ac50a2aea; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=2166a367d058811e596bf84ac50a2aea; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=2166a367d058811e596bf84ac50a2aea; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=2166a367d058811e596bf84ac50a2aea; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=28e61de7a53df2e1c3b617db5fdfb9fd; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - iaknIWmeBMli62LFcrNE
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Content-Length:
+      - '1095'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":{"enabled":true,"storageLocation":"\/var\/www\/html\/data\/admin","id":"admin","lastLogin":1772182780000,"backend":"Database","subadmin":[],"quota":{"free":39565029376,"used":39080128,"total":39604109504,"relative":0.1,"quota":-3},"manager":"","avatarScope":"v2-federated","email":null,"emailScope":"v2-federated","additional_mail":[],"additional_mailScope":[],"displayname":"admin","display-name":"admin","displaynameScope":"v2-federated","phone":"","phoneScope":"v2-local","address":"","addressScope":"v2-local","website":"","websiteScope":"v2-local","twitter":"","twitterScope":"v2-local","fediverse":"","fediverseScope":"v2-local","organisation":"","organisationScope":"v2-local","role":"","roleScope":"v2-local","headline":"","headlineScope":"v2-local","biography":"","biographyScope":"v2-local","profile_enabled":"1","profile_enabledScope":"v2-local","groups":["admin"],"language":"en","locale":"","notify_email":null,"backendCapabilities":{"setDisplayName":true,"setPassword":true}}}}'
+  recorded_at: Fri, 27 Feb 2026 09:00:09 GMT
+recorded_with: VCR 6.4.0

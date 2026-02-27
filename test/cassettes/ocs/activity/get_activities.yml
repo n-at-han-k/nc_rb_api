@@ -1,0 +1,156 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/apps/activity/api/v2/activity?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:52 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:52 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=TEES%2B7asEqD1kP%2FsqzMJ5MMx%2B660ZpGIhz%2FZms43Grkf4EnZh9G65GBkfGp0Nf%2FNQZIVZfm1KBY7v3hdo%2BIuMqBQQxj%2FE1awp6sHawYlSUt5kGTPy3p%2FQnNeY9YeFcPK;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0125765fab945b361ce3735d63ba3a16; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0125765fab945b361ce3735d63ba3a16; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0125765fab945b361ce3735d63ba3a16; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0125765fab945b361ce3735d63ba3a16; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=b1863932d6b869e17562aae6668fbfe7; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - GGarbzzEwAbnFuePh3Uo
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      X-Activity-First-Known:
+      - '139'
+      X-Activity-Last-Given:
+      - '86'
+      Link:
+      - <http://localhost:8080/ocs/v1.php/apps/activity/api/v2/activity?since=86&limit=50&sort=desc&format=json>;
+        rel="next"
+      Etag:
+      - 1d4c2363273b368734fd09035c611866
+      Content-Length:
+      - '25997'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":[{"activity_id":139,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted deep","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"80","name":"deep","path":"deep","link":"http:\/\/localhost:8080\/f\/80"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":80,"object_name":"\/deep","objects":{"80":"\/deep"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:51+00:00"},{"activity_id":136,"app":"files","type":"file_created","user":"admin","subject":"You
+        created deep\/nested\/path, deep\/nested and deep","subject_rich":["You created
+        {file3}, {file2} and {file1}",{"file1":{"type":"file","id":"80","name":"deep","path":"deep","link":"http:\/\/localhost:8080\/f\/80"},"file2":{"type":"file","id":"81","name":"nested","path":"deep\/nested","link":"http:\/\/localhost:8080\/f\/81"},"file3":{"type":"file","id":"82","name":"path","path":"deep\/nested\/path","link":"http:\/\/localhost:8080\/f\/82"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":80,"object_name":"\/deep","objects":{"82":"\/deep\/nested\/path","81":"\/deep\/nested","80":"\/deep"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:50+00:00"},{"activity_id":135,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted move-dest.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"79","name":"move-dest.txt","path":"move-dest.txt","link":"http:\/\/localhost:8080\/f\/79"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":79,"object_name":"\/move-dest.txt","objects":{"79":"\/move-dest.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:48+00:00"},{"activity_id":134,"app":"files","type":"file_changed","user":"admin","subject":"You
+        renamed move-src.txt to move-dest.txt","subject_rich":["You renamed {oldfile}
+        to {newfile}",{"newfile":{"type":"file","id":"79","name":"move-dest.txt","path":"move-dest.txt","link":"http:\/\/localhost:8080\/f\/79"},"oldfile":{"type":"file","id":"79","name":"move-src.txt","path":"move-src.txt","link":"http:\/\/localhost:8080\/f\/79"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":79,"object_name":"\/\/move-dest.txt","objects":{"79":"\/\/move-dest.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:59:47+00:00"},{"activity_id":133,"app":"files","type":"file_created","user":"admin","subject":"You
+        created move-src.txt","subject_rich":["You created {file}",{"file":{"type":"file","id":"79","name":"move-src.txt","path":"move-src.txt","link":"http:\/\/localhost:8080\/f\/79"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":79,"object_name":"\/move-src.txt","objects":{"79":"\/move-src.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:47+00:00"},{"activity_id":131,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted copy-dest.txt and copy-src.txt","subject_rich":["You deleted {file2}
+        and {file1}",{"file1":{"type":"file","id":"77","name":"copy-src.txt","path":"copy-src.txt","link":"http:\/\/localhost:8080\/f\/77"},"file2":{"type":"file","id":"78","name":"copy-dest.txt","path":"copy-dest.txt","link":"http:\/\/localhost:8080\/f\/78"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":77,"object_name":"\/copy-src.txt","objects":{"78":"\/copy-dest.txt","77":"\/copy-src.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:46+00:00"},{"activity_id":129,"app":"files","type":"file_created","user":"admin","subject":"You
+        created copy-dest.txt and copy-src.txt","subject_rich":["You created {file2}
+        and {file1}",{"file1":{"type":"file","id":"77","name":"copy-src.txt","path":"copy-src.txt","link":"http:\/\/localhost:8080\/f\/77"},"file2":{"type":"file","id":"78","name":"copy-dest.txt","path":"copy-dest.txt","link":"http:\/\/localhost:8080\/f\/78"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":77,"object_name":"\/copy-src.txt","objects":{"78":"\/copy-dest.txt","77":"\/copy-src.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:44+00:00"},{"activity_id":128,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted stat-test.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"76","name":"stat-test.txt","path":"stat-test.txt","link":"http:\/\/localhost:8080\/f\/76"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":76,"object_name":"\/stat-test.txt","objects":{"76":"\/stat-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:43+00:00"},{"activity_id":127,"app":"files","type":"file_created","user":"admin","subject":"You
+        created stat-test.txt","subject_rich":["You created {file}",{"file":{"type":"file","id":"76","name":"stat-test.txt","path":"stat-test.txt","link":"http:\/\/localhost:8080\/f\/76"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":76,"object_name":"\/stat-test.txt","objects":{"76":"\/stat-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:42+00:00"},{"activity_id":126,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted fav-test.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"75","name":"fav-test.txt","path":"fav-test.txt","link":"http:\/\/localhost:8080\/f\/75"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":75,"object_name":"\/fav-test.txt","objects":{"75":"\/fav-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:41+00:00"},{"activity_id":125,"app":"files","type":"file_created","user":"admin","subject":"You
+        created fav-test.txt","subject_rich":["You created {file}",{"file":{"type":"file","id":"75","name":"fav-test.txt","path":"fav-test.txt","link":"http:\/\/localhost:8080\/f\/75"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":75,"object_name":"\/fav-test.txt","objects":{"75":"\/fav-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:39+00:00"},{"activity_id":124,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted ruby-test-file.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"74","name":"ruby-test-file.txt","path":"ruby-test-file.txt","link":"http:\/\/localhost:8080\/f\/74"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":74,"object_name":"\/ruby-test-file.txt","objects":{"74":"\/ruby-test-file.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:38+00:00"},{"activity_id":123,"app":"files","type":"file_created","user":"admin","subject":"You
+        created ruby-test-file.txt","subject_rich":["You created {file}",{"file":{"type":"file","id":"74","name":"ruby-test-file.txt","path":"ruby-test-file.txt","link":"http:\/\/localhost:8080\/f\/74"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":74,"object_name":"\/ruby-test-file.txt","objects":{"74":"\/ruby-test-file.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:37+00:00"},{"activity_id":122,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted ruby-test-dir","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"72","name":"ruby-test-dir","path":"ruby-test-dir","link":"http:\/\/localhost:8080\/f\/72"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":72,"object_name":"\/ruby-test-dir","objects":{"72":"\/ruby-test-dir"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:35+00:00"},{"activity_id":120,"app":"files","type":"file_created","user":"admin","subject":"You
+        created ruby-test-dir\/nested.txt and ruby-test-dir","subject_rich":["You
+        created {file2} and {file1}",{"file1":{"type":"file","id":"72","name":"ruby-test-dir","path":"ruby-test-dir","link":"http:\/\/localhost:8080\/f\/72"},"file2":{"type":"file","id":"73","name":"nested.txt","path":"ruby-test-dir\/nested.txt","link":"http:\/\/localhost:8080\/f\/73"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":72,"object_name":"\/ruby-test-dir","objects":{"73":"\/ruby-test-dir\/nested.txt","72":"\/ruby-test-dir"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:34+00:00"},{"activity_id":119,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        deleted system tag ruby-test-tag","subject_rich":["You deleted system tag
+        {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":4,"name":"ruby-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":4,"object_name":"ruby-test-tag","objects":{"4":"ruby-test-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:27+00:00"},{"activity_id":118,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        created system tag ruby-test-tag","subject_rich":["You created system tag
+        {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":4,"name":"ruby-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":4,"object_name":"ruby-test-tag","objects":{"4":"ruby-test-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:26+00:00"},{"activity_id":117,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted tag-test.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"71","name":"tag-test.txt","path":"tag-test.txt","link":"http:\/\/localhost:8080\/f\/71"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":71,"object_name":"\/tag-test.txt","objects":{"71":"\/tag-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:26+00:00"},{"activity_id":116,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        deleted system tag assign-test-tag","subject_rich":["You deleted system tag
+        {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":3,"name":"assign-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":3,"object_name":"assign-test-tag","objects":{"3":"assign-test-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:25+00:00"},{"activity_id":115,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        removed system tag assign-test-tag from tag-test.txt","subject_rich":["You
+        removed system tag {systemtag} from {file}",{"actor":{"type":"user","id":"admin","name":"admin"},"file":{"type":"file","id":71,"name":"tag-test.txt","path":"tag-test.txt"},"systemtag":{"type":"systemtag","id":3,"name":"assign-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":71,"object_name":"","objects":{"71":""},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:24+00:00"},{"activity_id":114,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        added system tag assign-test-tag to tag-test.txt","subject_rich":["You added
+        system tag {systemtag} to {file}",{"actor":{"type":"user","id":"admin","name":"admin"},"file":{"type":"file","id":71,"name":"tag-test.txt","path":"tag-test.txt"},"systemtag":{"type":"systemtag","id":3,"name":"assign-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":71,"object_name":"","objects":{"71":""},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:24+00:00"},{"activity_id":113,"app":"files","type":"file_created","user":"admin","subject":"You
+        created tag-test.txt","subject_rich":["You created {file}",{"file":{"type":"file","id":"71","name":"tag-test.txt","path":"tag-test.txt","link":"http:\/\/localhost:8080\/f\/71"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":71,"object_name":"\/tag-test.txt","objects":{"71":"\/tag-test.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:23+00:00"},{"activity_id":112,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        created system tag assign-test-tag","subject_rich":["You created system tag
+        {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":3,"name":"assign-test-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":3,"object_name":"assign-test-tag","objects":{"3":"assign-test-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:22+00:00"},{"activity_id":111,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        deleted system tag renamed-tag","subject_rich":["You deleted system tag {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":2,"name":"renamed-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":2,"object_name":"renamed-tag","objects":{"2":"renamed-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:21+00:00"},{"activity_id":110,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        updated system tag update-tag to renamed-tag","subject_rich":["You updated
+        system tag {oldsystemtag} to {newsystemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"newsystemtag":{"type":"systemtag","id":2,"name":"renamed-tag","assignable":"1","visibility":"1"},"oldsystemtag":{"type":"systemtag","id":2,"name":"update-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":2,"object_name":"renamed-tag","objects":{"2":"renamed-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:20+00:00"},{"activity_id":109,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        created system tag update-tag","subject_rich":["You created system tag {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":2,"name":"update-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":2,"object_name":"update-tag","objects":{"2":"update-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:20+00:00"},{"activity_id":108,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        deleted system tag findme-tag","subject_rich":["You deleted system tag {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":1,"name":"findme-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":1,"object_name":"findme-tag","objects":{"1":"findme-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:19+00:00"},{"activity_id":107,"app":"systemtags","type":"systemtags","user":"admin","subject":"You
+        created system tag findme-tag","subject_rich":["You created system tag {systemtag}",{"actor":{"type":"user","id":"admin","name":"admin"},"systemtag":{"type":"systemtag","id":1,"name":"findme-tag","assignable":"1","visibility":"1"}}],"message":"","message_rich":["",[]],"object_type":"systemtag","object_id":1,"object_name":"findme-tag","objects":{"1":"findme-tag"},"link":"","icon":"http:\/\/localhost:8080\/core\/img\/actions\/tag.svg","datetime":"2026-02-27T08:59:18+00:00"},{"activity_id":105,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted Notes\/Testing and Notes\/Testing\/Categorized Note.md","subject_rich":["You
+        deleted {file2} and {file1}",{"file1":{"type":"file","id":"70","name":"Categorized
+        Note.md","path":"Notes\/Testing\/Categorized Note.md","link":"http:\/\/localhost:8080\/f\/70"},"file2":{"type":"file","id":"69","name":"Testing","path":"Notes\/Testing","link":"http:\/\/localhost:8080\/f\/69"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":70,"object_name":"\/Notes\/Testing\/Categorized
+        Note.md","objects":{"69":"\/Notes\/Testing","70":"\/Notes\/Testing\/Categorized
+        Note.md"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes\/Testing","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:16+00:00"},{"activity_id":104,"app":"files","type":"file_changed","user":"admin","subject":"You
+        changed Notes\/Testing\/Categorized Note.md","subject_rich":["You changed
+        {file}",{"file":{"type":"file","id":"70","name":"Categorized Note.md","path":"Notes\/Testing\/Categorized
+        Note.md","link":"http:\/\/localhost:8080\/f\/70"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":70,"object_name":"\/Notes\/Testing\/Categorized
+        Note.md","objects":{"70":"\/Notes\/Testing\/Categorized Note.md"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes\/Testing","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:59:15+00:00"},{"activity_id":102,"app":"files","type":"file_created","user":"admin","subject":"You
+        created Notes\/Testing\/Categorized Note.md and Notes\/Testing","subject_rich":["You
+        created {file2} and {file1}",{"file1":{"type":"file","id":"69","name":"Testing","path":"Notes\/Testing","link":"http:\/\/localhost:8080\/f\/69"},"file2":{"type":"file","id":"70","name":"Categorized
+        Note.md","path":"Notes\/Testing\/Categorized Note.md","link":"http:\/\/localhost:8080\/f\/70"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":69,"object_name":"\/Notes\/Testing","objects":{"70":"\/Notes\/Testing\/Categorized
+        Note.md","69":"\/Notes\/Testing"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:15+00:00"},{"activity_id":101,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted Notes\/Updated Note.md","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"61","name":"Updated
+        Note.md","path":"Notes\/Updated Note.md","link":"http:\/\/localhost:8080\/f\/61"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":61,"object_name":"\/Notes\/Updated
+        Note.md","objects":{"61":"\/Notes\/Updated Note.md"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:13+00:00"},{"activity_id":100,"app":"files","type":"file_changed","user":"admin","subject":"You
+        renamed Notes\/Test Note.md to Notes\/Updated Note.md","subject_rich":["You
+        renamed {oldfile} to {newfile}",{"newfile":{"type":"file","id":"61","name":"Updated
+        Note.md","path":"Notes\/Updated Note.md","link":"http:\/\/localhost:8080\/f\/61"},"oldfile":{"type":"file","id":"61","name":"Test
+        Note.md","path":"Notes\/Test Note.md","link":"http:\/\/localhost:8080\/f\/61"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":61,"object_name":"\/Notes\/Updated
+        Note.md","objects":{"61":"\/Notes\/Updated Note.md"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:59:11+00:00"},{"activity_id":98,"app":"files","type":"file_changed","user":"admin","subject":"You
+        changed Notes\/Test Note.md","subject_rich":["You changed {file1}",{"file1":{"type":"file","id":"61","name":"Test
+        Note.md","path":"Notes\/Test Note.md","link":"http:\/\/localhost:8080\/f\/61"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":61,"object_name":"\/Notes\/Test
+        Note.md","objects":{"61":"\/Notes\/Test Note.md"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/Notes","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:59:11+00:00"},{"activity_id":96,"app":"files","type":"file_created","user":"admin","subject":"You
+        created Notes\/Test Note.md and Notes","subject_rich":["You created {file2}
+        and {file1}",{"file1":{"type":"file","id":"60","name":"Notes","path":"Notes","link":"http:\/\/localhost:8080\/f\/60"},"file2":{"type":"file","id":"61","name":"Test
+        Note.md","path":"Notes\/Test Note.md","link":"http:\/\/localhost:8080\/f\/61"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":60,"object_name":"\/Notes","objects":{"61":"\/Notes\/Test
+        Note.md","60":"\/Notes"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:09+00:00"},{"activity_id":91,"app":"files","type":"file_changed","user":"admin","subject":"You
+        changed Photos\/Vineyard.jpg","subject_rich":["You changed {file}",{"file":{"type":"file","id":"49","name":"Vineyard.jpg","path":"Photos\/Vineyard.jpg","link":"http:\/\/localhost:8080\/f\/49"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":49,"object_name":"\/Photos\/Vineyard.jpg","objects":{"49":"\/Photos\/Vineyard.jpg"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:58:45+00:00"},{"activity_id":90,"app":"files","type":"file_created","user":"admin","subject":"You
+        created Photos\/Vineyard.jpg","subject_rich":["You created {file}",{"file":{"type":"file","id":"49","name":"Vineyard.jpg","path":"Photos\/Vineyard.jpg","link":"http:\/\/localhost:8080\/f\/49"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":49,"object_name":"\/Photos\/Vineyard.jpg","objects":{"49":"\/Photos\/Vineyard.jpg"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:58:45+00:00"},{"activity_id":89,"app":"files","type":"file_changed","user":"admin","subject":"You
+        changed Photos\/Gorilla.jpg","subject_rich":["You changed {file}",{"file":{"type":"file","id":"48","name":"Gorilla.jpg","path":"Photos\/Gorilla.jpg","link":"http:\/\/localhost:8080\/f\/48"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":48,"object_name":"\/Photos\/Gorilla.jpg","objects":{"48":"\/Photos\/Gorilla.jpg"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:58:45+00:00"},{"activity_id":88,"app":"files","type":"file_created","user":"admin","subject":"You
+        created Photos\/Gorilla.jpg","subject_rich":["You created {file}",{"file":{"type":"file","id":"48","name":"Gorilla.jpg","path":"Photos\/Gorilla.jpg","link":"http:\/\/localhost:8080\/f\/48"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":48,"object_name":"\/Photos\/Gorilla.jpg","objects":{"48":"\/Photos\/Gorilla.jpg"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:58:45+00:00"},{"activity_id":87,"app":"files","type":"file_changed","user":"admin","subject":"You
+        changed Photos\/Readme.md","subject_rich":["You changed {file}",{"file":{"type":"file","id":"47","name":"Readme.md","path":"Photos\/Readme.md","link":"http:\/\/localhost:8080\/f\/47"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":47,"object_name":"\/Photos\/Readme.md","objects":{"47":"\/Photos\/Readme.md"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/change.svg","datetime":"2026-02-27T08:58:45+00:00"},{"activity_id":86,"app":"files","type":"file_created","user":"admin","subject":"You
+        created Photos\/Readme.md","subject_rich":["You created {file}",{"file":{"type":"file","id":"47","name":"Readme.md","path":"Photos\/Readme.md","link":"http:\/\/localhost:8080\/f\/47"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":47,"object_name":"\/Photos\/Readme.md","objects":{"47":"\/Photos\/Readme.md"},"link":"http:\/\/localhost\/index.php\/apps\/files\/?dir=\/Photos","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:58:45+00:00"}]}}'
+  recorded_at: Fri, 27 Feb 2026 08:59:52 GMT
+recorded_with: VCR 6.4.0

@@ -1,0 +1,212 @@
+---
+http_interactions:
+- request:
+    method: put
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-file.txt
+    body:
+      encoding: UTF-8
+      string: Hello from Ruby test!
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - text/plain
+  response:
+    status:
+      code: 201
+      message: Created
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:36 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:37 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=kyrwQeosd2O20%2BIEbTq4SOwiwoqlaKk1bf0lEZq%2FzFhvxoTZAXeFRfeZyHVRGFlsoOGxbh2S%2BHCuFWsh008FlkR2KqUffgEPyB99usiOKffoY2LCdoHHaWi%2B0J0hFww2;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=7d2c5de231c78a3a5f3e202432f36111; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c0a6315d2b7c7edcd9f33d64e1e019cd; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c0a6315d2b7c7edcd9f33d64e1e019cd; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c0a6315d2b7c7edcd9f33d64e1e019cd; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c0a6315d2b7c7edcd9f33d64e1e019cd; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Oc-Fileid:
+      - 00000074ocmqegiwoxzy
+      Content-Length:
+      - '0'
+      Etag:
+      - '"91716d2bc9f93a22beaafca4feba0add"'
+      X-Request-Id:
+      - WKH958Z52xzKrSroO1BA
+      Oc-Etag:
+      - '"91716d2bc9f93a22beaafca4feba0add"'
+      X-Debug-Token:
+      - WKH958Z52xzKrSroO1BA
+      Content-Type:
+      - text/html; charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 08:59:37 GMT
+- request:
+    method: get
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-file.txt
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:37 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:37 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=FdyXJwekPmfN8%2BZmCQcgiQ0%2Bb6iUDxzdjV0GHV0RVRqsEIk6aSWbOwdgq0uZoWQqiU0mKlvYIYwOsPuP5e3OmbSPi6lhoqK03rumKYcIZ7ZqDZ7rZGBAbnHDOkVZ2TsG;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=864390f3346f8d0e306c3dda2c2ee04f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c97c64d215e68da827a05237890d0688; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c97c64d215e68da827a05237890d0688; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c97c64d215e68da827a05237890d0688; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c97c64d215e68da827a05237890d0688; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Last-Modified:
+      - Fri, 27 Feb 2026 08:59:37 GMT
+      Etag:
+      - '"91716d2bc9f93a22beaafca4feba0add"'
+      Content-Length:
+      - '21'
+      X-Request-Id:
+      - 437M2mv02aMK4BZ1NQu1
+      Oc-Etag:
+      - '"91716d2bc9f93a22beaafca4feba0add"'
+      X-Debug-Token:
+      - 437M2mv02aMK4BZ1NQu1
+      Content-Disposition:
+      - attachment; filename*=UTF-8''ruby-test-file.txt; filename="ruby-test-file.txt"
+      X-Accel-Buffering:
+      - 'no'
+      Content-Type:
+      - text/plain;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: Hello from Ruby test!
+  recorded_at: Fri, 27 Feb 2026 08:59:37 GMT
+- request:
+    method: delete
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-file.txt
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+  response:
+    status:
+      code: 204
+      message: No Content
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:37 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:38 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=rsyFL4Xgyx8csB%2BhkKIHOxGdMnUk4fkI4%2FaJnDQHx%2BGJVbcZddc7LbGw72JYnm9%2Boyr7kM%2FvReieCx8nTwHX1AbDgc9Dk9D1EMBoUlqm%2BNzyedeDEYwjdukn5MlXyajq;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0fd75969e2dae9110b15daf898934d84; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0fd75969e2dae9110b15daf898934d84; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0fd75969e2dae9110b15daf898934d84; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=0fd75969e2dae9110b15daf898934d84; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=684cf229ecd3b2a90d806abab5eb87c6; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      X-Request-Id:
+      - nSry2zJgiWgJjweOxrJH
+      X-Debug-Token:
+      - nSry2zJgiWgJjweOxrJH
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 08:59:38 GMT
+recorded_with: VCR 6.4.0

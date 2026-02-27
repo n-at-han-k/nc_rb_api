@@ -1,0 +1,73 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/cloud/apps?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:24 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:25 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=vUNhVy498Vqb%2FvDaat3GHscIcX1X%2FS903iZe0MlqaZo3aFV17I4mVU8j9FItE6yoQJ4Hv8MDg96Q1cvrd%2FS1HX8Iqcg61WFTylmFspuSjQqAbJlYnnwYez%2B5hlYD692k;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=66b9aa1e10f8fb40241f8f3997825abc; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=f60d18d7c730c59485ca28bcf2f6f39f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=f60d18d7c730c59485ca28bcf2f6f39f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=f60d18d7c730c59485ca28bcf2f6f39f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=f60d18d7c730c59485ca28bcf2f6f39f; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - HhJDGHyx0aBvYNEU0UbS
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Content-Length:
+      - '673'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":{"apps":["password_policy","twofactor_totp","sharebymail","files_pdfviewer","recommendations","comments","firstrunwizard","suspicious_login","admin_audit","nextcloud_announcements","federation","serverinfo","logreader","files_sharing","dashboard","updatenotification","related_resources","text","systemtags","files_versions","files_trashbin","notifications","survey_client","circles","files_reminders","photos","activity","weather_status","encryption","privacy","files_external","support","user_status","user_ldap","contactsinteraction","bruteforcesettings","notes"]}}}'
+  recorded_at: Fri, 27 Feb 2026 09:00:25 GMT
+recorded_with: VCR 6.4.0

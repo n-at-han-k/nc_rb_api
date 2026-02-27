@@ -1,0 +1,262 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/index.php/apps/notes/api/v1/settings
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:06 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:06 GMT; Max-Age=3600
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:07 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - oc_sessionPassphrase=GvHni9YjMsbk5OwtiX%2B3BC%2BkzjMVZIDMOqvCppOmRNUbnJAOef1RobQZv%2FmzL1f4xOG%2BeZ6N%2BR%2BQuD%2Fum3jJrRc%2BPWQjpZfxb2pHnX5In%2BSeokSRFc1eIEz%2FUP6No7nh;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1a90331959634903a3c7dcb36d7d1712; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1a90331959634903a3c7dcb36d7d1712; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=63684710c63fd73c76b11fa3b068dad6; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=63684710c63fd73c76b11fa3b068dad6; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=63684710c63fd73c76b11fa3b068dad6; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=63684710c63fd73c76b11fa3b068dad6; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e53b0789174a7d5fbd30598f618d4f63; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=ec48360885364fc2014e0e22a1016d78; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - fUlLQ0wJx1gCbqszozTf
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      X-Notes-Api-Versions:
+      - 0.2, 1.3, 1.4
+      Content-Length:
+      - '58'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"notesPath":"Notes","fileSuffix":".md","noteMode":"rich"}'
+  recorded_at: Fri, 27 Feb 2026 08:59:07 GMT
+- request:
+    method: put
+    uri: http://localhost:8080/index.php/apps/notes/api/v1/settings
+    body:
+      encoding: UTF-8
+      string: '{"notesPath":"Notes"}'
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:07 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:07 GMT; Max-Age=3600
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:07 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - oc_sessionPassphrase=Tzz5QZzco60%2FAxSDJXybGkAzPNEwOIdp2uQG8v%2Bh6dIEx99Z0gKPD03o2%2FWhXSgYNzcD%2Bf2vUW10MNDsgakPmJkekwnRYId51y%2BTrc8yZxWxHbSHb%2B7oDQNdBfffRcEE;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=367bd34e02ca8b17a74c3685b33686e0; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=730c8e35c7ca741c414e25af31667b45; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=730c8e35c7ca741c414e25af31667b45; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=730c8e35c7ca741c414e25af31667b45; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=730c8e35c7ca741c414e25af31667b45; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=9b7df774894f41000c0b67f3740a0fba; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=d9ed7bec9240ca76d60e37823e16a1fa; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=d9ed7bec9240ca76d60e37823e16a1fa; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - XX0jYukff59gShJxHg80
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      X-Notes-Api-Versions:
+      - 0.2, 1.3, 1.4
+      Content-Length:
+      - '58'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"notesPath":"Notes","fileSuffix":".md","noteMode":"rich"}'
+  recorded_at: Fri, 27 Feb 2026 08:59:07 GMT
+- request:
+    method: put
+    uri: http://localhost:8080/index.php/apps/notes/api/v1/settings
+    body:
+      encoding: UTF-8
+      string: '{"notesPath":"Notes"}'
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:07 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:08 GMT; Max-Age=3600
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:08 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_session_id=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_token=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; HttpOnly
+      - nc_username=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/;
+        HttpOnly
+      - oc_sessionPassphrase=HBRicQGS3geVYBRKueVCYixInkpQKHrGXMm3WZvBRQ0EtrC3zebfwGidzi1qKWLRt4%2BehDyY8fXF62dIweYVWLZ5Uug%2Fw%2Ful5SgN4dTIaRnClcDDJISFWZUa%2F9LsMJer;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1d10ceb3a74bb583b18963d50b3342dc; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1d10ceb3a74bb583b18963d50b3342dc; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=43409e4dcb1ad97f5ac83a46cefa83bc; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7017fdd3010a64500091d21cc8ffa1f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7017fdd3010a64500091d21cc8ffa1f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7017fdd3010a64500091d21cc8ffa1f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7017fdd3010a64500091d21cc8ffa1f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e641c002f0c30072e9483689e32579a6; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - kyNwymDNRj0LowWo77F1
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      X-Notes-Api-Versions:
+      - 0.2, 1.3, 1.4
+      Content-Length:
+      - '58'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"notesPath":"Notes","fileSuffix":".md","noteMode":"rich"}'
+  recorded_at: Fri, 27 Feb 2026 08:59:08 GMT
+recorded_with: VCR 6.4.0

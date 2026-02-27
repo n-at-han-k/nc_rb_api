@@ -1,0 +1,95 @@
+---
+http_interactions:
+- request:
+    method: propfind
+    uri: http://localhost:8080/remote.php/dav/trashbin/admin/trash
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8"?>
+        <d:propfind xmlns:d="DAV:" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns">
+          <d:prop>
+            <d:getlastmodified/>
+            <d:getetag/>
+            <d:getcontenttype/>
+            <d:getcontentlength/>
+            <d:resourcetype/>
+            <oc:id/>
+            <oc:fileid/>
+            <oc:size/>
+            <nc:trashbin-filename/>
+            <nc:trashbin-original-location/>
+            <nc:trashbin-deletion-time/>
+          </d:prop>
+        </d:propfind>
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - application/xml; charset=utf-8
+      Depth:
+      - '1'
+  response:
+    status:
+      code: 207
+      message: Multi-Status
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:28 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:28 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=QkR3Q%2BWhedc3tSJeJBcNZ41a2FSA5OS%2BT8Z2RXAob2vLnzDM8eK5a58lW39B3Fh805AHVA4zAmSvEWjb807gfK%2FIgM7Eg9uoCcd%2BcjVZDxZlYxvQuXC6mQsoqvknYHwq;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=4f248bb998e024896206636c787501c0; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=4f248bb998e024896206636c787501c0; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=4f248bb998e024896206636c787501c0; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=4f248bb998e024896206636c787501c0; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c1747bdb84d804732d5c02bb5c24abc4; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Vary:
+      - Brief,Prefer
+      Dav:
+      - 1, 3, extended-mkcol, access-control, calendarserver-principal-property-search,
+        nextcloud-checksum-update, nc-calendar-search, nc-enable-birthday-calendar
+      X-Request-Id:
+      - 3fM4jFnnh2nlUK8IKF19
+      X-Debug-Token:
+      - 3fM4jFnnh2nlUK8IKF19
+      Content-Length:
+      - '11859'
+      Content-Type:
+      - application/xml; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <d:multistatus xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns"><d:response><d:href>/remote.php/dav/trashbin/admin/trash/</d:href><d:propstat><d:prop><d:resourcetype><d:collection/></d:resourcetype></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getlastmodified/><d:getetag/><d:getcontenttype/><d:getcontentlength/><oc:id/><oc:fileid/><oc:size/><nc:trashbin-filename/><nc:trashbin-original-location/><nc:trashbin-deletion-time/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/share-test.txt.d1772182821</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 09:00:21 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>13</d:getcontentlength><d:resourcetype/><oc:id>107</oc:id><oc:fileid>107</oc:fileid><oc:size>13</oc:size><nc:trashbin-filename>share-test.txt</nc:trashbin-filename><nc:trashbin-original-location>share-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182821</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/share-path-test.txt.d1772182818</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 09:00:18 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>9</d:getcontentlength><d:resourcetype/><oc:id>106</oc:id><oc:fileid>106</oc:fileid><oc:size>9</oc:size><nc:trashbin-filename>share-path-test.txt</nc:trashbin-filename><nc:trashbin-original-location>share-path-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182818</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/share-update.txt.d1772182815</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 09:00:15 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>11</d:getcontentlength><d:resourcetype/><oc:id>105</oc:id><oc:fileid>105</oc:fileid><oc:size>11</oc:size><nc:trashbin-filename>share-update.txt</nc:trashbin-filename><nc:trashbin-original-location>share-update.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182815</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/version-restore.txt.d1772182800</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 09:00:00 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>16</d:getcontentlength><d:resourcetype/><oc:id>85</oc:id><oc:fileid>85</oc:fileid><oc:size>16</oc:size><nc:trashbin-filename>version-restore.txt</nc:trashbin-filename><nc:trashbin-original-location>version-restore.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182800</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/version-test.txt.d1772182796</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:56 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>9</d:getcontentlength><d:resourcetype/><oc:id>83</oc:id><oc:fileid>83</oc:fileid><oc:size>9</oc:size><nc:trashbin-filename>version-test.txt</nc:trashbin-filename><nc:trashbin-original-location>version-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182796</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/deep.d1772182791/</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:51 GMT</d:getlastmodified><d:getetag>1772182791</d:getetag><d:resourcetype><d:collection/></d:resourcetype><oc:id>80</oc:id><oc:fileid>80</oc:fileid><oc:size>0</oc:size><nc:trashbin-filename>deep</nc:trashbin-filename><nc:trashbin-original-location>deep</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182791</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getcontenttype/><d:getcontentlength/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/move-dest.txt.d1772182788</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:48 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>9</d:getcontentlength><d:resourcetype/><oc:id>79</oc:id><oc:fileid>79</oc:fileid><oc:size>9</oc:size><nc:trashbin-filename>move-dest.txt</nc:trashbin-filename><nc:trashbin-original-location>move-dest.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182788</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/copy-dest.txt.d1772182786</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:46 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>9</d:getcontentlength><d:resourcetype/><oc:id>78</oc:id><oc:fileid>78</oc:fileid><oc:size>9</oc:size><nc:trashbin-filename>copy-dest.txt</nc:trashbin-filename><nc:trashbin-original-location>copy-dest.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182786</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/copy-src.txt.d1772182785</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:45 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>9</d:getcontentlength><d:resourcetype/><oc:id>77</oc:id><oc:fileid>77</oc:fileid><oc:size>9</oc:size><nc:trashbin-filename>copy-src.txt</nc:trashbin-filename><nc:trashbin-original-location>copy-src.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182785</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/stat-test.txt.d1772182783</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:43 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>17</d:getcontentlength><d:resourcetype/><oc:id>76</oc:id><oc:fileid>76</oc:fileid><oc:size>17</oc:size><nc:trashbin-filename>stat-test.txt</nc:trashbin-filename><nc:trashbin-original-location>stat-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182783</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/fav-test.txt.d1772182781</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:41 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>13</d:getcontentlength><d:resourcetype/><oc:id>75</oc:id><oc:fileid>75</oc:fileid><oc:size>13</oc:size><nc:trashbin-filename>fav-test.txt</nc:trashbin-filename><nc:trashbin-original-location>fav-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182781</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/ruby-test-file.txt.d1772182778</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:38 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>21</d:getcontentlength><d:resourcetype/><oc:id>74</oc:id><oc:fileid>74</oc:fileid><oc:size>21</oc:size><nc:trashbin-filename>ruby-test-file.txt</nc:trashbin-filename><nc:trashbin-original-location>ruby-test-file.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182778</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/ruby-test-dir.d1772182775/</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:35 GMT</d:getlastmodified><d:getetag>1772182775</d:getetag><d:resourcetype><d:collection/></d:resourcetype><oc:id>72</oc:id><oc:fileid>72</oc:fileid><oc:size>14</oc:size><nc:trashbin-filename>ruby-test-dir</nc:trashbin-filename><nc:trashbin-original-location>ruby-test-dir</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182775</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getcontenttype/><d:getcontentlength/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/tag-test.txt.d1772182766</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:26 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>8</d:getcontentlength><d:resourcetype/><oc:id>71</oc:id><oc:fileid>71</oc:fileid><oc:size>8</oc:size><nc:trashbin-filename>tag-test.txt</nc:trashbin-filename><nc:trashbin-original-location>tag-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182766</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/Categorized%20Note.md.d1772182756</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:16 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/markdown</d:getcontenttype><d:getcontentlength>0</d:getcontentlength><d:resourcetype/><oc:id>70</oc:id><oc:fileid>70</oc:fileid><oc:size>0</oc:size><nc:trashbin-filename>Categorized Note.md</nc:trashbin-filename><nc:trashbin-original-location>Notes/Testing/Categorized Note.md</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182756</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/Testing.d1772182756/</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:16 GMT</d:getlastmodified><d:getetag>1772182756</d:getetag><d:resourcetype><d:collection/></d:resourcetype><oc:id>69</oc:id><oc:fileid>69</oc:fileid><oc:size>0</oc:size><nc:trashbin-filename>Testing</nc:trashbin-filename><nc:trashbin-original-location>Notes/Testing</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182756</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getcontenttype/><d:getcontentlength/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/Updated%20Note.md.d1772182753</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:13 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/markdown</d:getcontenttype><d:getcontentlength>15</d:getcontentlength><d:resourcetype/><oc:id>61</oc:id><oc:fileid>61</oc:fileid><oc:size>15</oc:size><nc:trashbin-filename>Updated Note.md</nc:trashbin-filename><nc:trashbin-original-location>Notes/Updated Note.md</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182753</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response></d:multistatus>
+  recorded_at: Fri, 27 Feb 2026 09:00:28 GMT
+recorded_with: VCR 6.4.0

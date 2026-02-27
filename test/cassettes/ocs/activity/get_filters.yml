@@ -1,0 +1,78 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/apps/activity/api/v2/activity/filters?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:53 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:53 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=B9I7DsLc9rFQCgBFop1wBtXXKTr3RsX5meArH0YLr8oodTPZictW91UIl%2BoE0rDqhI%2BVRZnkRhkRorfuzOq9fOBCijxHUgRVA3ItXNFVHhDFURKBSEzh4MzSdMe4n%2Bg2;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=259e8614a4f935e32a905c60595e44ca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=259e8614a4f935e32a905c60595e44ca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=259e8614a4f935e32a905c60595e44ca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=259e8614a4f935e32a905c60595e44ca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=66a065fe30cd1f9148b3c966fbc2b7ff; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - DfbvoNXwkQcEvOr4P17n
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Content-Length:
+      - '1508'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":[{"id":"all","name":"All
+        activities","icon":"http:\/\/localhost:8080\/apps\/activity\/img\/activity-dark.svg","priority":0},{"id":"self","name":"By
+        you","icon":"http:\/\/localhost:8080\/core\/img\/actions\/user.svg","priority":1},{"id":"by","name":"By
+        others","icon":"http:\/\/localhost:8080\/core\/img\/places\/contacts.svg","priority":2},{"id":"circles","name":"Circles","icon":"http:\/\/localhost:8080\/apps\/circles\/img\/circles.svg","priority":10},{"id":"files_favorites","name":"Favorites","icon":"http:\/\/localhost:8080\/core\/img\/actions\/star-dark.svg","priority":10},{"id":"files","name":"File
+        changes","icon":"http:\/\/localhost:8080\/core\/img\/places\/files.svg","priority":30},{"id":"security","name":"Security","icon":"http:\/\/localhost:8080\/core\/img\/actions\/password.svg","priority":30},{"id":"files_sharing","name":"File
+        shares","icon":"http:\/\/localhost:8080\/core\/img\/actions\/share.svg","priority":31},{"id":"calendar","name":"Calendar","icon":"http:\/\/localhost:8080\/core\/img\/places\/calendar.svg","priority":40},{"id":"calendar_todo","name":"To-dos","icon":"http:\/\/localhost:8080\/core\/img\/actions\/checkmark.svg","priority":40},{"id":"comments","name":"Comments","icon":"http:\/\/localhost:8080\/core\/img\/actions\/comment.svg","priority":40},{"id":"contacts","name":"Contacts","icon":"http:\/\/localhost:8080\/core\/img\/places\/contacts.svg","priority":40}]}}'
+  recorded_at: Fri, 27 Feb 2026 08:59:53 GMT
+recorded_with: VCR 6.4.0

@@ -1,0 +1,396 @@
+---
+http_interactions:
+- request:
+    method: mkcol
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-dir
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+  response:
+    status:
+      code: 201
+      message: Created
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:33 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:33 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=pOe%2BAH%2FmOMMp2glWcedqg%2F2VUsJeYaZ3Lhnxq5SHiYgx7UvrJ%2FHUWd2%2Boi%2FH23LE856bT1D6Lh7%2B0gZMJ0SGst76ixb8u9Q49REDtsnW56ev7Gq0tfX7qN21WHoQTr6t;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=6c9b9bc9f7de7d0dcc667be863ca98a8; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=876aba1646db673e2bb9f5c754de9417; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=876aba1646db673e2bb9f5c754de9417; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=876aba1646db673e2bb9f5c754de9417; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=876aba1646db673e2bb9f5c754de9417; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Oc-Fileid:
+      - 00000072ocmqegiwoxzy
+      Content-Length:
+      - '0'
+      X-Request-Id:
+      - EqgMusaZFHhuhodxcCtd
+      X-Debug-Token:
+      - EqgMusaZFHhuhodxcCtd
+      Content-Type:
+      - text/html; charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 08:59:33 GMT
+- request:
+    method: propfind
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-dir
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8"?>
+        <d:propfind xmlns:d="DAV:" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns">
+          <d:prop>
+            <d:getlastmodified/>
+            <d:getetag/>
+            <d:getcontenttype/>
+            <d:getcontentlength/>
+            <d:resourcetype/>
+            <oc:id/>
+            <oc:fileid/>
+            <oc:size/>
+            <oc:permissions/>
+            <oc:favorite/>
+            <nc:has-preview/>
+            <nc:mount-type/>
+            <oc:owner-display-name/>
+            <oc:share-types/>
+            <nc:is-encrypted/>
+          </d:prop>
+        </d:propfind>
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - application/xml; charset=utf-8
+      Depth:
+      - '1'
+  response:
+    status:
+      code: 207
+      message: Multi-Status
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:33 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:34 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=4geZffG%2BpXGS0%2Fr2DmboeC5U6KVSUbMvK8MfvmsMByjVzbI%2F2jb2FiX54u2CXaYuW%2FmUl8saAD%2B7YslHa1K7kQEaoJ75AodJOODzYRPtwfI4pcGh05Si%2FJERkKwrnKmR;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=6311e0fbbcbfb6099f9600159cc9d017; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=6311e0fbbcbfb6099f9600159cc9d017; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=6311e0fbbcbfb6099f9600159cc9d017; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=6311e0fbbcbfb6099f9600159cc9d017; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=eee99b240892f7a6c4152cca19715c19; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Vary:
+      - Brief,Prefer
+      Dav:
+      - 1, 3, extended-mkcol, access-control, calendarserver-principal-property-search,
+        nextcloud-checksum-update, nc-calendar-search, nc-enable-birthday-calendar
+      X-Request-Id:
+      - fuleioXn9ksE6jHwfjwb
+      X-Debug-Token:
+      - fuleioXn9ksE6jHwfjwb
+      Content-Length:
+      - '944'
+      Content-Type:
+      - application/xml; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <d:multistatus xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns"><d:response><d:href>/remote.php/dav/files/admin/ruby-test-dir/</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:33 GMT</d:getlastmodified><d:getetag>&quot;69a15cf5da136&quot;</d:getetag><d:resourcetype><d:collection/></d:resourcetype><oc:id>00000072ocmqegiwoxzy</oc:id><oc:fileid>72</oc:fileid><oc:size>0</oc:size><oc:permissions>RGDNVCK</oc:permissions><oc:favorite>0</oc:favorite><nc:has-preview>false</nc:has-preview><nc:mount-type></nc:mount-type><oc:owner-display-name>admin</oc:owner-display-name><oc:share-types/><nc:is-encrypted>0</nc:is-encrypted></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getcontenttype/><d:getcontentlength/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response></d:multistatus>
+  recorded_at: Fri, 27 Feb 2026 08:59:34 GMT
+- request:
+    method: put
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-dir/nested.txt
+    body:
+      encoding: UTF-8
+      string: nested content
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - text/plain
+  response:
+    status:
+      code: 201
+      message: Created
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:34 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:34 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=XzSUJLGtPDS5gtZh6xKytGZ2zXnMF8tpXhU7nYKqiOi8095PvRJxpaUWiYrddSncQBs22ve%2B10emll1jjFGo0sGxMsUKMPQ6%2FlNEkNUXZ9v0OHX3fWr0jJEPnPLHwUMt;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=a79797981eaa4b2da7fcb14f84a446e3; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=a79797981eaa4b2da7fcb14f84a446e3; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=a79797981eaa4b2da7fcb14f84a446e3; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=a79797981eaa4b2da7fcb14f84a446e3; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=edaa611d43c3e046f85356a75fe143b1; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Oc-Fileid:
+      - 00000073ocmqegiwoxzy
+      Content-Length:
+      - '0'
+      Etag:
+      - '"af526f8fbe5bdb3eb679757dbcb693e2"'
+      X-Request-Id:
+      - oiP4CJR8siSKQXlMmHq4
+      Oc-Etag:
+      - '"af526f8fbe5bdb3eb679757dbcb693e2"'
+      X-Debug-Token:
+      - oiP4CJR8siSKQXlMmHq4
+      Content-Type:
+      - text/html; charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 08:59:35 GMT
+- request:
+    method: propfind
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-dir
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8"?>
+        <d:propfind xmlns:d="DAV:" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns">
+          <d:prop>
+            <d:getlastmodified/>
+            <d:getetag/>
+            <d:getcontenttype/>
+            <d:getcontentlength/>
+            <d:resourcetype/>
+            <oc:id/>
+            <oc:fileid/>
+            <oc:size/>
+            <oc:permissions/>
+            <oc:favorite/>
+            <nc:has-preview/>
+            <nc:mount-type/>
+            <oc:owner-display-name/>
+            <oc:share-types/>
+            <nc:is-encrypted/>
+          </d:prop>
+        </d:propfind>
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - application/xml; charset=utf-8
+      Depth:
+      - '1'
+  response:
+    status:
+      code: 207
+      message: Multi-Status
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:35 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:35 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=e3jPgkZCppSAcakwC58iVRApAZHXgcE2wKBR1mRvXnQypwvA63fo0758jgC2Z8KNtPb2mzkpt6xg%2B8ep3jyNjjE15fCErkAPo9u%2BV5mhIuHszHhV1avb2RvPVdnITn1u;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1aa09ffc69891fd23319d74b8de5950f; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e3768a1ebcc438f986cf60a277816861; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e3768a1ebcc438f986cf60a277816861; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e3768a1ebcc438f986cf60a277816861; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=e3768a1ebcc438f986cf60a277816861; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Vary:
+      - Brief,Prefer
+      Dav:
+      - 1, 3, extended-mkcol, access-control, calendarserver-principal-property-search,
+        nextcloud-checksum-update, nc-calendar-search, nc-enable-birthday-calendar
+      X-Request-Id:
+      - ios8XjxDByVjTNm2liMY
+      X-Debug-Token:
+      - ios8XjxDByVjTNm2liMY
+      Content-Length:
+      - '1747'
+      Content-Type:
+      - application/xml; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <d:multistatus xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns"><d:response><d:href>/remote.php/dav/files/admin/ruby-test-dir/</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:34 GMT</d:getlastmodified><d:getetag>&quot;69a15cf6dee17&quot;</d:getetag><d:resourcetype><d:collection/></d:resourcetype><oc:id>00000072ocmqegiwoxzy</oc:id><oc:fileid>72</oc:fileid><oc:size>14</oc:size><oc:permissions>RGDNVCK</oc:permissions><oc:favorite>0</oc:favorite><nc:has-preview>false</nc:has-preview><nc:mount-type></nc:mount-type><oc:owner-display-name>admin</oc:owner-display-name><oc:share-types/><nc:is-encrypted>0</nc:is-encrypted></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getcontenttype/><d:getcontentlength/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/files/admin/ruby-test-dir/nested.txt</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 08:59:34 GMT</d:getlastmodified><d:getetag>&quot;af526f8fbe5bdb3eb679757dbcb693e2&quot;</d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>14</d:getcontentlength><d:resourcetype/><oc:id>00000073ocmqegiwoxzy</oc:id><oc:fileid>73</oc:fileid><oc:size>14</oc:size><oc:permissions>RGDNVW</oc:permissions><oc:favorite>0</oc:favorite><nc:has-preview>true</nc:has-preview><nc:mount-type></nc:mount-type><oc:owner-display-name>admin</oc:owner-display-name><oc:share-types/></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><nc:is-encrypted/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response></d:multistatus>
+  recorded_at: Fri, 27 Feb 2026 08:59:35 GMT
+- request:
+    method: delete
+    uri: http://localhost:8080/remote.php/dav/files/admin/ruby-test-dir
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+  response:
+    status:
+      code: 204
+      message: No Content
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:35 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:35 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=WGKAG1n5cCt885RZe8n5x91yK3O5Ehg1M8ukeIWZyd3s1CLFNGxQzeqo39YJl%2BtI%2BFUVBQqh7x9AuJMabptglMVYmzsWbETAjotaH5sloR7iCqfJz%2B9f3bfpmGazlyZ7;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=32ed72a96b841c40fb76058c008b0db8; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=32f0c0df83990dc94f99439e1d788474; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=32f0c0df83990dc94f99439e1d788474; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=32f0c0df83990dc94f99439e1d788474; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=32f0c0df83990dc94f99439e1d788474; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      X-Request-Id:
+      - HLcyBH2rz2gaK3WkO9Fw
+      X-Debug-Token:
+      - HLcyBH2rz2gaK3WkO9Fw
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 08:59:36 GMT
+recorded_with: VCR 6.4.0

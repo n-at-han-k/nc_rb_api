@@ -1,0 +1,77 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v2.php/apps/notifications/api/v2/notifications?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:18 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:18 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=wY%2BXu8bDtJkWc9pVA%2FNxtdvEahYHspWFE75ZPe18LRDn0AnMsAuzydk6wjQFjv6%2FtKsklK0jI6hq5W41fYsXE1MR1Oglg8STgwWWTyFnqftHqJa8cEcnMsBAUBmjv%2FJm;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=1a103ea15bf798ecd360a80dbe608c3e; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7607410acbb8d26e8456ade2800365a; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7607410acbb8d26e8456ade2800365a; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7607410acbb8d26e8456ade2800365a; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=c7607410acbb8d26e8456ade2800365a; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - JDHeTVSBgGX4i0c6E5RN
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Etag:
+      - '"d751713988987e9331980363e24189ce"'
+      X-Nextcloud-User-Status:
+      - online
+      Content-Length:
+      - '74'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":200,"message":"OK"},"data":[]}}'
+  recorded_at: Fri, 27 Feb 2026 08:59:18 GMT
+recorded_with: VCR 6.4.0

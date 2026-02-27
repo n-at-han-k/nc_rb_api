@@ -1,0 +1,86 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/apps/activity/api/v2/activity?format=json&limit=5
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 08:59:52 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 09:59:52 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=Os1%2BpriD2I1tLCKnJs2srJ8rdTDC9F%2FhgCG4bx3bU7bteskSF9ee93pNPDdGB3pCyMDA42O3VzOy%2BZGWG361e58Fd7RQN%2B0MdnD1Ni%2F8t3495tRzNmeJR0a6aExgmfBh;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=614bdbaf3fed98e43dc6f45b75c4be41; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=725176fca6e683b2c4eb24104afea21b; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=725176fca6e683b2c4eb24104afea21b; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=725176fca6e683b2c4eb24104afea21b; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=725176fca6e683b2c4eb24104afea21b; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - vWDcZCfyujsApOFYlSZA
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      X-Activity-First-Known:
+      - '139'
+      X-Activity-Last-Given:
+      - '135'
+      Link:
+      - <http://localhost:8080/ocs/v1.php/apps/activity/api/v2/activity?since=135&limit=5&sort=desc&format=json>;
+        rel="next"
+      Etag:
+      - fa4039b424477b7468950e7cb84d3a31
+      Content-Length:
+      - '2065'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":[{"activity_id":139,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted deep","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"80","name":"deep","path":"deep","link":"http:\/\/localhost:8080\/f\/80"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":80,"object_name":"\/deep","objects":{"80":"\/deep"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:51+00:00"},{"activity_id":136,"app":"files","type":"file_created","user":"admin","subject":"You
+        created deep\/nested\/path, deep\/nested and deep","subject_rich":["You created
+        {file3}, {file2} and {file1}",{"file1":{"type":"file","id":"80","name":"deep","path":"deep","link":"http:\/\/localhost:8080\/f\/80"},"file2":{"type":"file","id":"81","name":"nested","path":"deep\/nested","link":"http:\/\/localhost:8080\/f\/81"},"file3":{"type":"file","id":"82","name":"path","path":"deep\/nested\/path","link":"http:\/\/localhost:8080\/f\/82"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":80,"object_name":"\/deep","objects":{"82":"\/deep\/nested\/path","81":"\/deep\/nested","80":"\/deep"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/add-color.svg","datetime":"2026-02-27T08:59:50+00:00"},{"activity_id":135,"app":"files","type":"file_deleted","user":"admin","subject":"You
+        deleted move-dest.txt","subject_rich":["You deleted {file}",{"file":{"type":"file","id":"79","name":"move-dest.txt","path":"move-dest.txt","link":"http:\/\/localhost:8080\/f\/79"}}],"message":"","message_rich":["",[]],"object_type":"files","object_id":79,"object_name":"\/move-dest.txt","objects":{"79":"\/move-dest.txt"},"link":"http:\/\/localhost:8080\/apps\/files\/?dir=\/","icon":"http:\/\/localhost:8080\/apps\/files\/img\/delete-color.svg","datetime":"2026-02-27T08:59:48+00:00"}]}}'
+  recorded_at: Fri, 27 Feb 2026 08:59:52 GMT
+recorded_with: VCR 6.4.0

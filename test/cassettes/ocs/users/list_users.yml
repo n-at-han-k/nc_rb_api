@@ -1,0 +1,73 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/ocs/v1.php/cloud/users?format=json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:05 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:05 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=akokeBfAKxCwmSyskHAt9mydrK5u8L6viH1M1y0a1QDxkq2WTFJZ2tFFp7WqAxETTKMSILnh2%2BbtaOzj5Izi3HSJ7SykT3KgrK9yeCaSWHQ3%2FUWHlnnFzmvHjlIfcfT9;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=04867c7b58bfdfefc3f5b7099fb28b06; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=04867c7b58bfdfefc3f5b7099fb28b06; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=04867c7b58bfdfefc3f5b7099fb28b06; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=04867c7b58bfdfefc3f5b7099fb28b06; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=42cd73be8fc70cc7dfd82636f6514677; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - Elh3yvC1tPxMKXpucOLk
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Content-Length:
+      - '125'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":{"users":["admin"]}}}'
+  recorded_at: Fri, 27 Feb 2026 09:00:05 GMT
+recorded_with: VCR 6.4.0

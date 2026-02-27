@@ -1,0 +1,76 @@
+---
+http_interactions:
+- request:
+    method: put
+    uri: http://localhost:8080/ocs/v1.php/apps/weather_status/api/v1/location?format=json
+    body:
+      encoding: UTF-8
+      string: '{"lat":40.7128,"lon":-74.006}'
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:22 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:22 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=zEl0lBGrS6tH2c0po5N5bS8aRBWPV2OEqhzhOR6BbOf9m8NPwgz6r8KPQ%2FkSZ902bw1huYhPtsoM7LMIt2LVg4qcOmf5GD21Z1VmsZ8C9OZXuJaAJ8MCqf3E0NScHTG4;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=2c737abac83e0c72e572f2b95f8c4907; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=514cfcb444b2a403ecc59087715b3bed; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=514cfcb444b2a403ecc59087715b3bed; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=514cfcb444b2a403ecc59087715b3bed; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=514cfcb444b2a403ecc59087715b3bed; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';base-uri 'none';manifest-src 'self';frame-ancestors 'none'
+      X-Request-Id:
+      - d9Dih1jbXu2EaZMYhaW9
+      Cache-Control:
+      - no-cache, no-store, must-revalidate
+      Feature-Policy:
+      - autoplay 'none';camera 'none';fullscreen 'none';geolocation 'none';microphone
+        'none';payment 'none'
+      Content-Length:
+      - '165'
+      Content-Type:
+      - application/json; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: '{"ocs":{"meta":{"status":"ok","statuscode":100,"message":"OK","totalitems":"","itemsperpage":""},"data":{"address":"New
+        York, 10007, United States","success":true}}}'
+  recorded_at: Fri, 27 Feb 2026 09:00:22 GMT
+recorded_with: VCR 6.4.0

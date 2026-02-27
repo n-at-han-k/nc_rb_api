@@ -1,0 +1,229 @@
+---
+http_interactions:
+- request:
+    method: put
+    uri: http://localhost:8080/remote.php/dav/files/admin/trash-test.txt
+    body:
+      encoding: UTF-8
+      string: trash test content
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - text/plain
+  response:
+    status:
+      code: 201
+      message: Created
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:30 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:31 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=QAsVIOCdgSUKMQDH%2FARHVnIt7xUDgxdFIe728jKpLSDATdY7h0P18rBzfzZ7etrOmF26NYFEyuGDWBfcJbArFI%2FFxvSocMNb65McjIFmOvp6U8Y%2BEC6w1f6jHJAQeNKN;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=89b2029966af91ff17008b15c7f49dca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=89b2029966af91ff17008b15c7f49dca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=89b2029966af91ff17008b15c7f49dca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=89b2029966af91ff17008b15c7f49dca; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=a79715b434b9cf9f9935c4c402b12681; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Oc-Fileid:
+      - 00000111ocmqegiwoxzy
+      Content-Length:
+      - '0'
+      Etag:
+      - '"308a75ace4e694771bc673eaa04e8dc8"'
+      X-Request-Id:
+      - kA6wVDw6H8dCrBSmio7A
+      Oc-Etag:
+      - '"308a75ace4e694771bc673eaa04e8dc8"'
+      X-Debug-Token:
+      - kA6wVDw6H8dCrBSmio7A
+      Content-Type:
+      - text/html; charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 09:00:31 GMT
+- request:
+    method: delete
+    uri: http://localhost:8080/remote.php/dav/files/admin/trash-test.txt
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+  response:
+    status:
+      code: 204
+      message: No Content
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:31 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:31 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=5ekqhZUjO%2BP44BFofYnXiKZ4Q8t9Nvkh4NcaE3qUN6kmvkY1mZQo8sCVbIDJ%2F0G0aQseafuwQepTAJYqxCTy3xKBuLcwrqV057eAg7EzBIf0TI2rWQNdWS6HvN3luWbJ;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=9c82e0bb3d09a3fac0a7bc2814f69bc9; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=b8f2d3e60b1ec2160fdec4b66c941304; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=b8f2d3e60b1ec2160fdec4b66c941304; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=b8f2d3e60b1ec2160fdec4b66c941304; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=b8f2d3e60b1ec2160fdec4b66c941304; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      X-Request-Id:
+      - GcJrTujZM8GzEkrEtVDl
+      X-Debug-Token:
+      - GcJrTujZM8GzEkrEtVDl
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Fri, 27 Feb 2026 09:00:32 GMT
+- request:
+    method: propfind
+    uri: http://localhost:8080/remote.php/dav/trashbin/admin/trash
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8"?>
+        <d:propfind xmlns:d="DAV:" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns">
+          <d:prop>
+            <d:getlastmodified/>
+            <d:getetag/>
+            <d:getcontenttype/>
+            <d:getcontentlength/>
+            <d:resourcetype/>
+            <oc:id/>
+            <oc:fileid/>
+            <oc:size/>
+            <nc:trashbin-filename/>
+            <nc:trashbin-original-location/>
+            <nc:trashbin-deletion-time/>
+          </d:prop>
+        </d:propfind>
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Content-Type:
+      - application/xml; charset=utf-8
+      Depth:
+      - '1'
+  response:
+    status:
+      code: 207
+      message: Multi-Status
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:32 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - cookie_test=test; expires=Fri, 27 Feb 2026 10:00:32 GMT; Max-Age=3600
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=547QTno9P6PeFbkgE5cVmN9LlTHkqjEgdASYLRoMxCO1bTkE33pPr89SQWSrWN53ykD%2F9aJ%2Bwvmu%2BRsUwu55tz7DAYJy7IVQ2mjDR0gG7VG6VTXnzx8jUK2sSwB%2BiMlb;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=cacef7fc3bc996bfd38622642d75f0b5; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=cacef7fc3bc996bfd38622642d75f0b5; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=cacef7fc3bc996bfd38622642d75f0b5; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=cacef7fc3bc996bfd38622642d75f0b5; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=eaf1f61f9b6b1b185a2894a96c8278dc; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - default-src 'none';
+      Vary:
+      - Brief,Prefer
+      Dav:
+      - 1, 3, extended-mkcol, access-control, calendarserver-principal-property-search,
+        nextcloud-checksum-update, nc-calendar-search, nc-enable-birthday-calendar
+      X-Request-Id:
+      - 9fDRlUb4MyoXNZoWuHt2
+      X-Debug-Token:
+      - 9fDRlUb4MyoXNZoWuHt2
+      Content-Length:
+      - '1293'
+      Content-Type:
+      - application/xml; charset=utf-8
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <d:multistatus xmlns:d="DAV:" xmlns:s="http://sabredav.org/ns" xmlns:oc="http://owncloud.org/ns" xmlns:nc="http://nextcloud.org/ns"><d:response><d:href>/remote.php/dav/trashbin/admin/trash/</d:href><d:propstat><d:prop><d:resourcetype><d:collection/></d:resourcetype></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat><d:propstat><d:prop><d:getlastmodified/><d:getetag/><d:getcontenttype/><d:getcontentlength/><oc:id/><oc:fileid/><oc:size/><nc:trashbin-filename/><nc:trashbin-original-location/><nc:trashbin-deletion-time/></d:prop><d:status>HTTP/1.1 404 Not Found</d:status></d:propstat></d:response><d:response><d:href>/remote.php/dav/trashbin/admin/trash/trash-test.txt.d1772182831</d:href><d:propstat><d:prop><d:getlastmodified>Fri, 27 Feb 2026 09:00:31 GMT</d:getlastmodified><d:getetag></d:getetag><d:getcontenttype>text/plain</d:getcontenttype><d:getcontentlength>18</d:getcontentlength><d:resourcetype/><oc:id>111</oc:id><oc:fileid>111</oc:fileid><oc:size>18</oc:size><nc:trashbin-filename>trash-test.txt</nc:trashbin-filename><nc:trashbin-original-location>trash-test.txt</nc:trashbin-original-location><nc:trashbin-deletion-time>1772182831</nc:trashbin-deletion-time></d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat></d:response></d:multistatus>
+  recorded_at: Fri, 27 Feb 2026 09:00:32 GMT
+recorded_with: VCR 6.4.0

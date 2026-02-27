@@ -1,0 +1,68 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://localhost:8080/status.php
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - "<REDACTED_AUTH>"
+      Ocs-Apirequest:
+      - 'true'
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Fri, 27 Feb 2026 09:00:36 GMT
+      Server:
+      - Apache/2.4.62 (Debian)
+      Referrer-Policy:
+      - no-referrer
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Robots-Tag:
+      - noindex, nofollow
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Powered-By:
+      - PHP/8.2.27
+      Set-Cookie:
+      - nc_sameSiteCookielax=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=lax
+      - nc_sameSiteCookiestrict=true; path=/; httponly;expires=Fri, 31-Dec-2100 23:59:59
+        GMT; SameSite=strict
+      - oc_sessionPassphrase=tFKPg67N2P8uHdlD3%2BCvah4S%2BqDTXoaNWXbjyYJJHD8x2fRblgNz3aIbvwukE7a2t12u8IApXUDAC26yVXDSRinRByh%2BE9D%2BGClPIygZXxXwnuR0y2qAklmiDPhlVsyM;
+        path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=bff3ede514844bc90d8de07616cb3aaa; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=bff3ede514844bc90d8de07616cb3aaa; path=/; HttpOnly; SameSite=Lax
+      - ocmqegiwoxzy=bff3ede514844bc90d8de07616cb3aaa; path=/; HttpOnly; SameSite=Lax
+      Content-Security-Policy:
+      - 'default-src ''self''; script-src ''self'' ''nonce-RHVFbDhUTHdLTjRjL0R2K0xzdHRCeDRIM1hJTHRreFJLREZDd0ZGd3g0QT06YUlob2t4MitTYXRWaTFXdlI2Y01TWGRUOWdkaDBEa2NmM2dyaVFjM3ZyST0='';
+        style-src ''self'' ''unsafe-inline''; frame-src *; img-src * data: blob:;
+        font-src ''self'' data:; media-src *; connect-src *; object-src ''none'';
+        base-uri ''self'';'
+      Access-Control-Allow-Origin:
+      - "*"
+      Content-Length:
+      - '172'
+      Content-Type:
+      - application/json
+    body:
+      encoding: UTF-8
+      string: '{"installed":true,"maintenance":false,"needsDbUpgrade":false,"version":"28.0.14.1","versionstring":"28.0.14","edition":"","productname":"Nextcloud","extendedSupport":false}'
+  recorded_at: Fri, 27 Feb 2026 09:00:36 GMT
+recorded_with: VCR 6.4.0
