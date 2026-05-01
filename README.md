@@ -1,5 +1,7 @@
 # nc_rb_api
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/nc_rb_api)
+
 A transparent Ruby client for the Nextcloud API, covering both OCS (REST) and WebDAV endpoints.
 
 ## Requirements
